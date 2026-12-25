@@ -1,11 +1,10 @@
 /*CODE LEGEND: when searching using ctrl+f*/
 /*body*/
-    /*wrapper*/
-        /*>sidebar*/
-            /*>avatar*/
-            /*>menu*/
-        /*main*/
-            /*>iframe*/
+    /*>sidebar*/
+        /*>avatar*/
+        /*>menu*/
+    /*main*/
+        /*>iframe*/
     /*footer*/
 
 /*body*/
@@ -15,16 +14,11 @@
 
 /*first level*/
 body, html {
-    padding: 0;
-    margin: 0;
-    height: 100%;
     background-color: #161616;
     color: #dbdbdb;
     font-family: Lucida Console;
-    box-sizing: border-box;
     /*Border-box allows box-sizing (width x height) to include padding and borders into its size, so that what you put is what you get. */
     cursor: url(assets/images/cursor.png), auto;
-
 }
 
 a {
@@ -88,14 +82,6 @@ b {
     color:#C82A72
 }
 
-.wrapper {
-    position: relative;
-    margin: auto;
-    top: 25%;
-    width: 55%;
-    height: 40%;
-}
-
 .mybutton {
     text-align: left;
     position: fixed;
@@ -151,24 +137,27 @@ b {
     text-align: right;
 }
 
+.wrapper {
+    position:relative;
+    height:90%;
+    width:auto;
+}
+
 /*second level*/
 .sidebar {
-    float: left;   
-    width: 25%;
-    height: 100%;
+    float:left;
+    height: 90%;
+    width: 20%;
 }
 
 .main {
-    float: right;
-    width: 75%;
-    height: 100%;
-    border: 3px double #C82A72;
-    box-sizing: border-box;
+    float:right;
 }
 
 .page {
     background-color: #161616;
     padding: 24px;
+    float:center;
 }
 
 .page h1:first-child {
@@ -176,19 +165,16 @@ b {
 }
 
 /*third level*/
-.avatar {
-    position:relative;
-    margin:auto;
-    width: 200px;
-    height: 200px;
+.avatar img{
+    height: 100px;
+    width: auto;
     border-bottom: #C82A72 3px double;
+    display:block;
 }
 
 .menu {
-    padding: 1%;
-    text-align: center;
-    height: 50%;
-    overflow-y: auto;
+    text-align:center;
+    display:block;
 }
 
 .menu a {
